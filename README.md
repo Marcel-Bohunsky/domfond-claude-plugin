@@ -13,8 +13,8 @@ DomFond is an independent application by [VisionEdge, s. r. o.](https://visioned
 
 | Tool | What it returns |
 |---|---|
-| `get_loan_conditions` | The 2026 interest rate, loan limit, share of costs and maturity for each renovation purpose |
-| `calculate_loan` | A loan estimate for a building: maximum loan for each purpose and in total, interest rate, monthly and annual payment and the part of the loan the fund may forgive |
+| `get_loan_conditions` | The current interest rate, loan limit, share of costs and maturity for each renovation purpose |
+| `calculate_loan` | A loan estimate for a building: maximum loan for each purpose and in total, interest rate, monthly and annual payment and the part of the loan the fund may forgive. With the number of flats and the share of non-residential premises the estimate is more precise: small buildings have higher limits and non-residential premises lower the costs that count |
 | `get_application_window` | Whether the fund accepts applications today and when the yearly window (15 January to 31 August) opens or closes |
 | `explain_term` | Explanations of Slovak terms such as SVB (association of flat owners) or list vlastníctva (ownership certificate) |
 
@@ -30,12 +30,12 @@ Install DomFond from the Claude directory, or add the connector yourself:
 
 ## Example prompts
 
-- What are the ŠFRB interest rates and loan limits for renovating an apartment building in 2026?
-- Estimate the ŠFRB loan for insulating our block of flats: 3,000 m² of flats, works cost 600,000 EUR.
+- What are the current ŠFRB interest rates and loan limits for renovating an apartment building?
+- Estimate the ŠFRB loan for insulating our block of flats: 18 flats with 1,200 m² in total, works cost 500,000 EUR.
 - Can we submit an ŠFRB loan application for our apartment building today?
 - What does SVB mean for apartment buildings in Slovakia?
 
-You can ask in Slovak or in English. Answers follow the 2026 conditions under Act No. 150/2013 Coll. and Decree No. 284/2013 Coll. as amended. They are estimates: the fund decides on every application, and the conditions for later years may change.
+You can ask in Slovak or in English. Answers follow the conditions for the current year under Act No. 150/2013 Coll. and Decree No. 284/2013 Coll. as amended. They are estimates: the fund decides on every application, and the conditions for later years may change.
 
 ## Troubleshooting
 

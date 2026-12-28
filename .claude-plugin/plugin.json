@@ -1,7 +1,7 @@
 {
   "name": "visionedge-domfond",
   "displayName": "DomFond",
-  "version": "1.0.6",
+  "version": "1.0.8",
   "description": "Conditions and calculations of loans from the Slovak State Housing Development Fund (ŠFRB) for renovating apartment buildings: interest rates, limits, loan and payment estimate, forgiveness, application window and Slovak terms.",
   "author": {
     "name": "VisionEdge, s. r. o.",
